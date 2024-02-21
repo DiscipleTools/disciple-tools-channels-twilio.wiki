@@ -1,3 +1,3 @@
-I want to send notification over SMS.
+I want to send notifications over SMS.
 
 I need to:
