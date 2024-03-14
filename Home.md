@@ -32,7 +32,7 @@ Messaging Services is a free Twilio feature designed to make it easier to send m
 
 Therefore, you'll need to create a new messaging service from within your Twilio account; which will then be automatically detected by the plugin, following a refresh.
 
-See the [Getting started with Messaging Services](https://support.twilio.com/hc/en-us/articles/223181308-Getting-started-with-Messaging-Services) guide, for more details.
+See the [Getting Started With Twilio Messaging Services](https://github.com/DiscipleTools/disciple-tools-channels-twilio/wiki/Getting-Started-With-Twilio-Messaging-Services) guide, for more details.
 
 Update settings and proceed to D.T notification setup.
 
