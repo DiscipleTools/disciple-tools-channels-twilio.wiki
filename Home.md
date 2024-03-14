@@ -1,4 +1,4 @@
-As a D.T Admin i want to all @mentions and assignments to be sent over sms by default.
+As a D.T Admin, I want all @mentions and assignments to be sent over sms by default.
 
 I need to:
 
@@ -26,9 +26,13 @@ The following types are currently supported:
 
 **Twilio Messaging Service**
 
-Default messaging service to be used with Twilio feature - Select DT Magic Links.
-
 ![Screenshot 2024-02-29 at 10 38 04](https://github.com/DiscipleTools/disciple-tools-channels-twilio/assets/19330800/88cdc2cd-402e-4c28-839b-6902c507aba1)
+
+Messaging Services is a free Twilio feature designed to make it easier to send messages at-scale, as well as across multiple countries. In short, a Messaging Service is a container for multiple Twilio message senders (e.g. phone numbers, WhatsApp senders).
+
+Therefore, you'll need to create a new messaging service from within your Twilio account; which will then be automatically detected by the plugin, following a refresh.
+
+See the [Getting started with Messaging Services](https://support.twilio.com/hc/en-us/articles/223181308-Getting-started-with-Messaging-Services) guide, for more details.
 
 Update settings and proceed to D.T notification setup.
 
